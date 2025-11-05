@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<panorama id="node1" hassounds="0" apprev="21010" appversion="7.1.11">
+  <input width="2976" height="2976" overlap="1" leveltileurl="tiles/node1/cf_%c/l_%l/c_%x/tile_%y.jpg" leveltilesize="510" levelbias="0.400" levelbiashidpi="1.000" levelingpitch="0" levelingroll="0">
+    <level width="2976" predecode="0" preload="0" height="2976"/>
+    <level width="1488" predecode="0" preload="0" height="1488"/>
+    <level width="744" predecode="0" preload="0" height="744"/>
+    <level width="372" predecode="1" preload="1" height="372"/>
+    <preview strip="1" color="0x808080"/>
+  </input>
+  <view pannorth="0" fovmode="2">
+    <start fov="100" pan="0" tilt="0" projection="4"/>
+    <flyin fov="170" pan="0" tilt="-90" projection="9"/>
+    <min pan="0" tilt="-90" fovpixel="2"/>
+    <max fov="140" fovfisheye="360" pan="360" tilt="90" fovstereographic="330" scaletofit="1"/>
+  </view>
+  <userdata title="DCIM\Camera01\IMG_20251104_090557_00_066.ins" description="" altitude="193.50" source="" customnodeid="" nodeid="node1" comment="" datetime="04.11.2025 9:06" heading="0" author="" longitude="64.440833" latitude="39.751389" info="" tags="Desktop" copyright=""/>
+  <hotspots width="180" smoothmovement="0" wordwrap="1" height="20">
+    <label width="180" backgroundcolor="0xffffff" backgroundalpha="1" borderalpha="1" wordwrap="1" borderradius="1" height="20" enabled="1" background="1" bordercolor="0x000000" border="1" textalpha="1" textcolor="0x000000"/>
+    <polystyle bordercolor="0x0000ff" backgroundcolor="0x0000ff" backgroundalpha="0.25098" borderalpha="1" mode="0" handcursor="1"/>
+  </hotspots>
+  <media/>
+  <transition zoomfov="40" zoomafteroutfov="40" zoomspeed="2" delay="none" zoomout="0" zoomoutpause="1" enabled="1" zoomafterinfov="140" type="crossdissolve" blendtime="1" softedge="0" zoomin="0" blendcolor="0x000000"/>
+  <animation syncanimationwithvideo="0" clipsrandom="0" animsequence="Animation01" useinautorotation="0"/>
+  <control contextprojections="0" speedwheel="1" dblclickfullscreen="0" lockedmouse="0" lockedwheel="0" simulatemass="1" contextfullscreen="1" invertwheel="0" rubberband="0" zoomcentercursor="1" lockedkeyboard="0" sensitivity="8" lockedkeyboardzoom="0" contextvr="1" invertcontrol="1" hideabout="0"/>
+  <projectuserdata author="" description="" copyright="" comment="" tags="" title=""/>
+</panorama>
